@@ -50,3 +50,36 @@ _**Popularity: The supremacy of spark in big data world is due to its adaptabili
 
 # Data modeling 
 Data modeling is the process of creating a visual representation, or "blueprint," of how an organization's data is organized, stored, and related, using diagrams and symbols. It defines data entities, attributes, and their relationships, clarifying how data is used and ensuring consistency and integrity. Data models serve as documentation and a framework for database design, software development, and analytics, helping businesses understand complex datasets and make informed decisions. 
+
+Why Data Modeling is Important 
+* Understanding Data Requirements: It clarifies what data an organization collects, how it's structured, and how it will be used.
+* Database Design: Data models inform the architecture and design of databases, ensuring data is stored efficiently and logically.
+* Improved Analytics: By providing a clear and consistent view of data, data modeling supports business intelligence and analytics, allowing users to find and trust the data they need.
+* Resolving Data Issues: It helps identify and resolve potential issues before they arise, managing complexities across various data sources and platforms.
+
+Types of Data Models
+There are three main levels of abstraction in data modeling: 
+* [Conceptual Data Models](https://www.google.com/search?sca_esv=11fc98e86e716b16&sxsrf=AE3TifOwOOqVl_caij-5U-p3Z0CmgbjeYw%3A1759305217930&q=Conceptual+Data+Models&sa=X&sqi=2&ved=2ahUKEwjruMPUwoKQAxW4U2wGHT-7O6oQxccNegUIiAIQAQ&mstk=AUtExfDfksNGl-W255JuVtLBVH9ywtsMrezTZ_Y97wCsS49c0HJn7guqQ9pGuJR27JrGdCUEep70ksfa9ZvlThSkcTk7pxZaryAftfOe6RCKLE-ALKFMrxyaJufO6zlyfym6JA55Be-jgq99XbHU8jg7DCQs967GucemTnc8-3-eAioRWNM&csui=3): These are high-level, abstract models that focus on the main entities, attributes, and relationships that are important to the business. 
+* [Logical Data Models](https://www.google.com/search?sca_esv=11fc98e86e716b16&sxsrf=AE3TifOwOOqVl_caij-5U-p3Z0CmgbjeYw%3A1759305217930&q=Logical+Data+Models&sa=X&sqi=2&ved=2ahUKEwjruMPUwoKQAxW4U2wGHT-7O6oQxccNegUIgQIQAQ&mstk=AUtExfDfksNGl-W255JuVtLBVH9ywtsMrezTZ_Y97wCsS49c0HJn7guqQ9pGuJR27JrGdCUEep70ksfa9ZvlThSkcTk7pxZaryAftfOe6RCKLE-ALKFMrxyaJufO6zlyfym6JA55Be-jgq99XbHU8jg7DCQs967GucemTnc8-3-eAioRWNM&csui=3): These models define the structure of the data without considering the physical database, providing more detail than a conceptual model. 
+* [Physical Data Models](https://www.google.com/search?sca_esv=11fc98e86e716b16&sxsrf=AE3TifOwOOqVl_caij-5U-p3Z0CmgbjeYw%3A1759305217930&q=Physical+Data+Models&sa=X&sqi=2&ved=2ahUKEwjruMPUwoKQAxW4U2wGHT-7O6oQxccNegUIgwIQAQ&mstk=AUtExfDfksNGl-W255JuVtLBVH9ywtsMrezTZ_Y97wCsS49c0HJn7guqQ9pGuJR27JrGdCUEep70ksfa9ZvlThSkcTk7pxZaryAftfOe6RCKLE-ALKFMrxyaJufO6zlyfym6JA55Be-jgq99XbHU8jg7DCQs967GucemTnc8-3-eAioRWNM&csui=3): These are the most detailed, specifying how the data will be physically stored in a database, including tables, columns, and data types.
+
+***
+
+# Data warehousing 
+Data warehousing is the process of collecting, integrating, storing, and managing data from multiple sources in a central repository. It enables organizations to organize large volumes of historical data for efficient querying, analysis, and reporting.
+
+The main goal of data warehousing is to support decision-making by providing clean, consistent, and timely access to data. It ensures fast data retrieval even when working with massive datasets.
+
+<img width="800" height="500" alt="image" src="https://github.com/user-attachments/assets/efe0efcc-184c-4d84-8547-0e2b9e4e6265" />
+
+### **Components of Data Warehouse**
+
+The main components of a data warehouse include:
+
+* Data Sources: These are the various operational systems, databases, and external data feeds that provide raw data to be stored in the warehouse.
+* ETL (Extract, Transform, Load) Process: The ETL process is responsible for extracting data from different sources, transforming it into a suitable format, and loading it into the data warehouse.
+* Data Warehouse Database: This is the central repository where cleaned and transformed data is stored. It is typically organized in a multidimensional format for efficient querying and reporting.
+* Metadata: Metadata describes the structure, source, and usage of data within the warehouse, making it easier for users and systems to understand and work with the data.
+* Data Marts: These are smaller, more focused data repositories derived from the data warehouse, designed to meet the needs of specific business departments or functions.
+* OLAP (Online Analytical Processing) Tools: [OLAP tools](https://www.geeksforgeeks.org/data-analysis/olap-servers/) allow users to analyze data in multiple dimensions, providing deeper insights and supporting complex analytical queries.
+* End-User Access Tools: These are reporting and analysis tools, such as dashboards or [Business Intelligence (BI) tools](https://www.geeksforgeeks.org/power-bi/what-is-business-intelligence/), that enable business users to query the data warehouse and generate reports.
