@@ -83,3 +83,21 @@ The main components of a data warehouse include:
 * Data Marts: These are smaller, more focused data repositories derived from the data warehouse, designed to meet the needs of specific business departments or functions.
 * OLAP (Online Analytical Processing) Tools: [OLAP tools](https://www.geeksforgeeks.org/data-analysis/olap-servers/) allow users to analyze data in multiple dimensions, providing deeper insights and supporting complex analytical queries.
 * End-User Access Tools: These are reporting and analysis tools, such as dashboards or [Business Intelligence (BI) tools](https://www.geeksforgeeks.org/power-bi/what-is-business-intelligence/), that enable business users to query the data warehouse and generate reports.
+
+
+***
+
+# Apache Airflow
+Apache Airflow is an open-source, Python-based platform for programmatically creating, scheduling, and monitoring complex workflows or data pipelines. It allows users to define workflows as directed acyclic graphs (DAGs) of tasks, providing a rich user interface for visualizing dependencies and progress, and is widely used in data engineering, MLOps, and infrastructure management to automate and orchestrate these processes.  
+
+Common Use Cases
+* [ETL/ELT Data Pipelines](https://www.google.com/search?sca_esv=2236234dce6e64d8&sxsrf=AE3TifOcEN4snGcL7CYq_zqYTKGaW835Lw%3A1759317415162&q=ETL%2FELT+Data+Pipelines&sa=X&ved=2ahUKEwisxM-M8IKQAxWTSWwGHXn1K4gQxccNegUIqwIQAQ&mstk=AUtExfD8y-Ul_Bs6MRVC7g4xL-veGXKaEs0uK1SGr7MMQ5d6U2dgnhcWGoxssYH-MIIx3ZkEyibCkmsaECcdh4DG6eKYr-jKsVZ_lhS1Am8GYrTe-l6O1F0cwDZ35XFpKVLAJZqoPs6yCXkGu9a3l5oYchU4-pkV6WvStyig29Wdn2g7VFGSiXuexBh2txKFRS3rr1g0nDyc_nHnJUdnSxCkMlDfaiQxD2ozy45jkTwfHUROo5F7fXA0ubgOngw3htpaBvLSkWBNG02BZkaUsRIUma_-&csui=3): Orchestrating the extract, transform, and load (ETL) processes to deliver clean data ready for consumption. 
+* [Machine Learning Operations (MLOps)](https://www.google.com/search?sca_esv=2236234dce6e64d8&sxsrf=AE3TifOcEN4snGcL7CYq_zqYTKGaW835Lw%3A1759317415162&q=Machine+Learning+Operations+%28MLOps%29&sa=X&ved=2ahUKEwisxM-M8IKQAxWTSWwGHXn1K4gQxccNegUIrgIQAQ&mstk=AUtExfD8y-Ul_Bs6MRVC7g4xL-veGXKaEs0uK1SGr7MMQ5d6U2dgnhcWGoxssYH-MIIx3ZkEyibCkmsaECcdh4DG6eKYr-jKsVZ_lhS1Am8GYrTe-l6O1F0cwDZ35XFpKVLAJZqoPs6yCXkGu9a3l5oYchU4-pkV6WvStyig29Wdn2g7VFGSiXuexBh2txKFRS3rr1g0nDyc_nHnJUdnSxCkMlDfaiQxD2ozy45jkTwfHUROo5F7fXA0ubgOngw3htpaBvLSkWBNG02BZkaUsRIUma_-&csui=3): Managing the entire machine learning lifecycle, from model training to deployment. 
+* Infrastructure Management: Automating the provisioning and management of infrastructure resources. 
+* Business Operations: Building core business applications that rely on complex data workflows.
+
+
+***
+
+# Apache Kafka
+Apache Kafka is an open-source event streaming platform used to build real-time data pipelines and streaming applications. It functions as a distributed system where "producers" send data to "brokers" that organize it into "topics," and "consumers" can read and process that data in real-time. Kafka excels at handling large volumes of data, acting as a centralized system for real-time data feeds, stream processing, and data integration by combining messaging, storage, and processing capabilities.  
