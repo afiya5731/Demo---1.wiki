@@ -45,3 +45,8 @@ Ideal Use Cases:
 * Interactive data exploration: Ad hoc analysis and data discovery with [Spark SQL.](https://www.geeksforgeeks.org/dbms/difference-between-apache-hive-and-apache-spark-sql/)
 
 _**Popularity: The supremacy of spark in big data world is due to its adaptability, scalability, and robustness. Its vast developer community and extensive ecosystem of tools contribute to its widespread adoption.**_
+
+***
+
+# Data modeling 
+Data modeling is the process of creating a visual representation, or "blueprint," of how an organization's data is organized, stored, and related, using diagrams and symbols. It defines data entities, attributes, and their relationships, clarifying how data is used and ensuring consistency and integrity. Data models serve as documentation and a framework for database design, software development, and analytics, helping businesses understand complex datasets and make informed decisions. 
